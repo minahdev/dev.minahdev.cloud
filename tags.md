@@ -15,14 +15,15 @@ permalink: /tags/
   <div class="tagcloud">
   {% for p in site.projects %}
     {% assign n = site.posts | where: "project", p.name | size %}
-    <a class="tag tag--big tag--proj" href="#{{ p.name }}">{{ p.name }} <span>{{ n }}</span></a>
+    <a class="tag tag--big tag--proj" href="#{{ p.name | replace: ' ', '-' }}">{{ p.name }} <span>{{ n }}</span></a>
   {% endfor %}
   </div>
 </section>
 
 {% for p in site.projects %}
 {% assign posts = site.posts | where: "project", p.name %}
-<section class="taggroup" id="{{ p.name }}">
+{%- comment -%} 프로젝트 이름에 빈칸이 있으면(가족 달력) id 가 깨지므로 '-' 로 바꾼다. 글의 프로젝트 링크(post.html)도 같은 규칙 {%- endcomment -%}
+<section class="taggroup" id="{{ p.name | replace: ' ', '-' }}">
   <h2>{{ p.name }} <span>{{ posts.size }}편 · {{ p.blurb }}</span></h2>
   <ol class="feed feed--tight">
   {% for post in posts %}

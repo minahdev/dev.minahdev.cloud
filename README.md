@@ -27,7 +27,7 @@ summary: 목록에 보일 한 줄. 결론을 미리 말해도 된다.
 |---|---|
 | `title` | 콜론이 들어가면 따옴표로 감싼다 |
 | `date` | `+0900` 까지 적는다. 미래 날짜면 빌드에 안 들어간다 |
-| `project` | `Pace` 또는 `Arda`. `_config.yml` 의 `projects` 에 있는 이름이어야 그 로그에 묶인다 |
+| `project` | `Pace`, `가족 달력`, `Arda` 중 하나. `_config.yml` 의 `projects` 에 있는 이름이어야 그 로그에 묶인다 |
 | `tags` | 갈래. 프로젝트 이름은 넣지 않는다 (`project` 가 따로 있다) |
 | `summary` | 없어도 되지만 목록이 허전해진다 |
 

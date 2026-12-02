@@ -41,6 +41,10 @@ projects:
     desc: FastAPI · Next.js · Flutter 를 한 저장소에서 굴리는 모노레포.
     log: /pace/
     url: https://pace.minahdev.cloud
+  - name: 가족 달력
+    blurb: 개인 프로젝트 · 가족용
+    desc: 멀리 사는 가족이 서로의 일정을 보는 달력. 엄마 폰 바탕화면의 웹앱과 맥북의 FastAPI.
+    log: /family/
   - name: Arda
     blurb: 팀 프로젝트 · 4인
     desc: AI 채용 자동화 플랫폼. 프론트엔드와 앱 두 도메인을 맡았다.

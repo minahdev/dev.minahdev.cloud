@@ -8,7 +8,7 @@ layout: default
     {% if page.project %}
     {% assign proj = site.projects | where: "name", page.project | first %}
     <p class="post__proj">
-      <a href="{{ '/tags/#' | append: page.project | relative_url }}">{{ page.project }}</a>
+      <a href="{{ '/tags/#' | append: page.project | replace: ' ', '-' | relative_url }}">{{ page.project }}</a>
       {% if proj %}<span>{{ proj.blurb }}</span>{% endif %}
     </p>
     {% endif %}
